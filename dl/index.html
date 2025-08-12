@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beginner’s Guide — Deep Learning vs Machine Learning</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/white.css"
+      id="theme"
+    />
+    <style>
+      :root {
+        --accent: #2563eb;
+        --soft: #eef2ff;
+      }
+      .reveal .slides {
+        text-align: left;
+      }
+      .reveal section {
+        font-size: 30px;
+      }
+      h1,
+      h2,
+      h3 {
+        letter-spacing: 0.2px;
+      }
+      .big {
+        font-size: 38px;
+      }
+      .note {
+        font-size: 0.8em;
+        opacity: 0.8;
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 22px;
+      }
+      .card {
+        background: var(--soft);
+        border-left: 6px solid var(--accent);
+        padding: 14px 16px;
+        border-radius: 12px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.95em;
+      }
+      th,
+      td {
+        border-bottom: 1px solid #e5e7eb;
+        padding: 10px 8px;
+      }
+      th {
+        color: #1f2937;
+      }
+      .center {
+        text-align: center;
+      }
+      .pill {
+        display: inline-block;
+        padding: 0.25em 0.6em;
+        border: 1px solid #e5e7eb;
+        border-radius: 999px;
+        font-size: 0.7em;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <h1>Deep Learning vs Machine Learning</h1>
+          <p class="big">A simple, beginner‑friendly guide</p>
+          <p>
+            <span class="pill">No heavy math</span>
+            <span class="pill">Clear examples</span>
+            <span class="pill">When to use which</span>
+          </p>
+        </section>
+
+        <section>
+          <h2>What is Machine Learning?</h2>
+          <div class="card">
+            ML = computers learn patterns from data to make predictions.
+          </div>
+          <ul>
+            <li>We choose simple inputs (features) like age, price, clicks…</li>
+            <li>
+              Common models: <b>linear models</b>, <b>decision trees</b>,
+              <b>random forests/gradient boosting</b>.
+            </li>
+            <li>
+              Great for <b>tables</b> (rows/columns) and small‑to‑medium data.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>What is Deep Learning?</h2>
+          <div class="card">
+            DL = a kind of ML that uses <b>neural networks</b> with many layers.
+          </div>
+          <ul>
+            <li>Learns its own features from raw data.</li>
+            <li>Great for <b>images, text, audio, video</b>.</li>
+            <li>Usually needs more data and more compute (often a GPU).</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Everyday Examples</h2>
+          <div class="grid-2">
+            <div>
+              <h3>Machine Learning</h3>
+              <ul>
+                <li>Email spam vs. not spam (from word counts & metadata)</li>
+                <li>Predict house price from size, location, rooms</li>
+                <li>Credit risk scoring on customer history</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Deep Learning</h3>
+              <ul>
+                <li>Face unlock on phones (images)</li>
+                <li>Voice assistants (audio → text)</li>
+                <li>Chatbots & translators (text)</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>When to Use Which?</h2>
+          <div class="grid-2">
+            <div class="card">
+              <h3>
+                Use <span style="color: #059669">Machine Learning</span> if…
+              </h3>
+              <ul>
+                <li>Your data is <b>tabular</b> (rows/columns).</li>
+                <li>
+                  You have <b>limited data</b> or need <b>fast results</b>.
+                </li>
+                <li>
+                  You need <b>explanations</b> (why a prediction happened).
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Use <span style="color: #7c3aed">Deep Learning</span> if…</h3>
+              <ul>
+                <li>
+                  Your data is <b>unstructured</b> (images, text, audio, video).
+                </li>
+                <li>
+                  You have <b>lots of data</b> or can use a
+                  <b>pretrained model</b>.
+                </li>
+                <li>Best accuracy matters more than speed/compute.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>1‑Minute Decision Rule</h2>
+          <ul>
+            <li>
+              <b>Is your data mostly tables?</b> → Start with <b>ML</b> (e.g.,
+              XGBoost/CatBoost).
+            </li>
+            <li>
+              <b>Is it images/text/audio/video?</b> → Try <b>DL</b> (use a
+              pretrained model).
+            </li>
+            <li>
+              <b>Stuck?</b> Build a quick ML baseline first, then test a small
+              DL model.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Simple Comparison</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Topic</th>
+                <th>Machine Learning</th>
+                <th>Deep Learning</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Data Type</td>
+                <td>Tables</td>
+                <td>Images/Text/Audio/Video</td>
+              </tr>
+              <tr>
+                <td>Data Needed</td>
+                <td>Low → Medium</td>
+                <td>Medium → High</td>
+              </tr>
+              <tr>
+                <td>Speed</td>
+                <td>Fast to train & run</td>
+                <td>Slower; needs GPU</td>
+              </tr>
+              <tr>
+                <td>Explainability</td>
+                <td>Easier</td>
+                <td>Harder</td>
+              </tr>
+              <tr>
+                <td>Accuracy</td>
+                <td>Great on tables</td>
+                <td>Great on unstructured data</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section>
+          <h2>Tiny Case Studies</h2>
+          <div class="grid-2">
+            <div>
+              <h3>Store Sales Forecast</h3>
+              <p>
+                Data: date, store, items, price → <b>ML</b> (gradient boosting)
+                works well.
+              </p>
+            </div>
+            <div>
+              <h3>Classify Product Photos</h3>
+              <p>Data: images → <b>DL</b> (pretrained CNN/Transformer) wins.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>How to Start (Beginner‑friendly)</h2>
+          <div class="grid-2">
+            <div class="card">
+              <h3>Machine Learning</h3>
+              <ol>
+                <li>Clean your table (missing values, types).</li>
+                <li>Split train/test.</li>
+                <li>Train <b>CatBoost/XGBoost</b>.</li>
+                <li>Check accuracy; look at feature importance.</li>
+              </ol>
+            </div>
+            <div class="card">
+              <h3>Deep Learning</h3>
+              <ol>
+                <li>
+                  Pick a <b>pretrained</b> model (image: ResNet/ViT, text:
+                  BERT).
+                </li>
+                <li>Fine‑tune on your small dataset.</li>
+                <li>Evaluate; watch for overfitting.</li>
+                <li>If slow, try <b>smaller</b> or <b>distilled</b> model.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Costs & Practical Tips</h2>
+          <ul>
+            <li><b>ML</b> runs on a laptop/CPU; cheap and quick.</li>
+            <li><b>DL</b> may need a GPU; try smaller models first.</li>
+            <li>Always build a simple baseline before scaling up.</li>
+            <li>Keep a validation set to check real progress.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Common Myths</h2>
+          <ul>
+            <li>“DL is always better” → ❌ Not on tabular data.</li>
+            <li>
+              “You need millions of samples” → ❌ Pretrained models help a lot.
+            </li>
+            <li>
+              “Explainability is impossible” → ❌ Harder, but tools exist.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Summary</h2>
+          <ul>
+            <li>
+              Tables → start with <b>ML</b>. Media (image/text/audio/video) →
+              try <b>DL</b>.
+            </li>
+            <li>Use pretrained models to save data & time.</li>
+            <li>Begin simple, measure, then improve.</li>
+          </ul>
+          <p class="note">
+            Tip: keep slides as a checklist when starting a new project.
+          </p>
+        </section>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+    <script>
+      const deck = new Reveal({
+        hash: true,
+        slideNumber: true,
+        progress: true,
+        transition: 'slide',
+      });
+      deck.initialize();
+    </script>
+  </body>
+</html>
